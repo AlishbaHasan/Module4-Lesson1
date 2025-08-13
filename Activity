@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>JAVASCRIPT</title>
+    </head>
+    <body>
+        <script>
+            document.write("Hello World <br>")
+            document.write("Hello World")
+            document.write("Addition of 400 and 550 is",400+550,"<br>")
+            document.write("Subtraction of 1200 and 550 is",1200-550,"<br>")
+            document.write("Division of 5500 and 550 is",5500/550,"<br>")
+            document.write("Multiplication of 400 and 550 is",400*550,"<br>")
+            var x = Number(prompt("Enter a number"))
+            var y = Number(prompt("Enter another number"))
+            document.write("Addition of",x,"and",y,"is",x+y)
+            document.write("Subtraction of",x,"and",y,"is",x-y)
+            document.write("Multiplication of",x,"and",y,"is",x*y)
+            document.write("Division of",x,"and",y,"is",x/y)
+
+        </script>
+    </body>
+</html>
